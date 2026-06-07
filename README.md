@@ -211,5 +211,5 @@ If you'd like to improve this project:
 This project is licensed under the MIT License.
 
 
-## Show Your Support ⭐
+## Show Your Support 
 If you found this project helpful, please give it a ⭐ on GitHub!
